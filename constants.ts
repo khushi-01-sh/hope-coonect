@@ -18,7 +18,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
     history: 'Founded in 2012 by local social workers to support street children.',
     contactEmail: 'help@bikaner.org',
     contactPhone: '+91 95115 13496',
-    foundedYear: 2012
+    foundedYear: 2012,
+    minAge: 2,
+    maxAge: 15
   },
   {
     id: '2',
@@ -35,7 +37,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
     history: 'Established in 1998, focused on reintegrating children into society.',
     contactEmail: 'contact@aashraymumbai.org',
     contactPhone: '+91 22 2600 5555',
-    foundedYear: 1998
+    foundedYear: 1998,
+    minAge: 2,
+    maxAge: 15
   },
   {
     id: '3',
@@ -52,7 +56,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
     history: 'Part of a national network started in 2005 to protect street children.',
     contactEmail: 'info@kilkaridelhi.org',
     contactPhone: '+91 11 2300 4444',
-    foundedYear: 2005
+    foundedYear: 2005,
+    minAge: 1,
+    maxAge: 14
   },
   {
     id: '4',
@@ -69,7 +75,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
     history: 'Founded in 1995 by local teachers to support displaced youth.',
     contactEmail: 'contact@sunshinehaven.org',
     contactPhone: '+1 555-0101',
-    foundedYear: 1995
+    foundedYear: 1995,
+    minAge: 3,
+    maxAge: 14
   },
   {
   id: '5',
@@ -86,7 +94,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2010 by local NGOs to provide safe shelter for abandoned children.',
   contactEmail: 'support@shantihome.org',
   contactPhone: '+91 98290 11223',
-  foundedYear: 2010
+  foundedYear: 2010,
+    minAge: 3,
+    maxAge: 18
 },
 {
   id: '6',
@@ -103,7 +113,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2008 with the mission of uplifting orphaned children.',
   contactEmail: 'info@baljeevancare.org',
   contactPhone: '+91 99281 22011',
-  foundedYear: 2008
+  foundedYear: 2008,
+    minAge: 5,
+    maxAge: 16
 },
 {
   id: '7',
@@ -120,7 +132,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2001 by social activists to support underprivileged children.',
   contactEmail: 'care@nirmalashram.org',
   contactPhone: '+91 99290 44551',
-  foundedYear: 2001
+  foundedYear: 2001,
+    minAge: 4,
+    maxAge: 16
 },
 {
   id: '8',
@@ -137,7 +151,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2015 to improve educational access for disadvantaged kids.',
   contactEmail: 'contact@aarohanbikaner.org',
   contactPhone: '+91 97856 33110',
-  foundedYear: 2015
+  foundedYear: 2015,
+    minAge: 3,
+    maxAge: 17
 },
 {
   id: '9',
@@ -154,7 +170,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2003 to support underprivileged children in Jaipur.',
   contactEmail: 'contact@sriramhome.org',
   contactPhone: '+91 99888 11223',
-  foundedYear: 2003
+  foundedYear: 2003,
+    minAge: 6,
+    maxAge: 16
 },
 {
   id: '10',
@@ -171,7 +189,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Running since 1985 and providing a home-like environment to kids.',
   contactEmail: 'help@anandashram.in',
   contactPhone: '+91 98408 55221',
-  foundedYear: 1985
+  foundedYear: 1985,
+    minAge: 2,
+    maxAge: 18
 },
 {
   id: '11',
@@ -188,7 +208,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2010 by tech professionals.',
   contactEmail: 'info@ashakiran.org',
   contactPhone: '+91 90088 44112',
-  foundedYear: 2010
+  foundedYear: 2010,
+    minAge: 6,
+    maxAge: 15
 },
 {
   id: '12',
@@ -205,7 +227,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2007 to support homeless children.',
   contactEmail: 'support@balsuraksha.org',
   contactPhone: '+91 98909 77221',
-  foundedYear: 2007
+  foundedYear: 2007,
+    minAge: 6,
+    maxAge: 14
 },
 {
   id: '13',
@@ -222,7 +246,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2001 for street children.',
   contactEmail: 'hello@navajyoti.org',
   contactPhone: '+91 97000 33112',
-  foundedYear: 2001
+  foundedYear: 2001,
+    minAge: 2,
+    maxAge: 18
 },
 {
   id: '14',
@@ -239,7 +265,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 1999 and expanded to multiple units.',
   contactEmail: 'care@mothergrace.org',
   contactPhone: '+91 90510 22991',
-  foundedYear: 1999
+  foundedYear: 1999,
+    minAge: 6,
+    maxAge: 17
 },
 {
   id: '15',
@@ -256,7 +284,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Opened in 2014 with community funding.',
   contactEmail: 'sunrise@childcenter.in',
   contactPhone: '+91 88900 11881',
-  foundedYear: 2014
+  foundedYear: 2014,
+    minAge: 2,
+    maxAge: 16
 },
 {
   id: '16',
@@ -273,7 +303,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Running since 1990 across multiple districts.',
   contactEmail: 'info@sahyog.org',
   contactPhone: '+91 87120 55112',
-  foundedYear: 1990
+  foundedYear: 1990,
+    minAge: 2,
+    maxAge: 17
 },
 {
   id: '17',
@@ -290,7 +322,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2012 to help coastal region orphans.',
   contactEmail: 'contact@littlehearts.org',
   contactPhone: '+91 88061 22112',
-  foundedYear: 2012
+  foundedYear: 2012,
+    minAge: 3,
+    maxAge: 18
 },
 {
   id: '18',
@@ -307,7 +341,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Operational since 1988.',
   contactEmail: 'stxavier@childrenhome.in',
   contactPhone: '+91 94470 55221',
-  foundedYear: 1988
+  foundedYear: 1988,
+    minAge: 6,
+    maxAge: 18
 },
 {
   id: '19',
@@ -324,7 +360,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2005 by IT professionals.',
   contactEmail: 'help@harmonykids.org',
   contactPhone: '+91 93270 91881',
-  foundedYear: 2005
+  foundedYear: 2005,
+    minAge: 2,
+    maxAge: 18
 },
 {
   id: '20',
@@ -341,7 +379,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2016 by local professors.',
   contactEmail: 'futurecare@ngo.org',
   contactPhone: '+91 90902 11771',
-  foundedYear: 2016
+  foundedYear: 2016,
+    minAge: 3,
+    maxAge: 17
 },
 {
   id: '21',
@@ -358,7 +398,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2011 by city volunteers.',
   contactEmail: 'contact@brightfuture.org',
   contactPhone: '+91 98989 23232',
-  foundedYear: 2011
+  foundedYear: 2011,
+    minAge: 6,
+    maxAge: 17
 },
 {
   id: '22',
@@ -375,7 +417,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2009 to support urban slum children.',
   contactEmail: 'help@newlifecare.org',
   contactPhone: '+91 91220 44112',
-  foundedYear: 2009
+  foundedYear: 2009,
+    minAge: 1,
+    maxAge: 18
 },
 {
   id: '23',
@@ -392,7 +436,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Operational since 2013.',
   contactEmail: 'support@smilehome.in',
   contactPhone: '+91 99888 45231',
-  foundedYear: 2013
+  foundedYear: 2013,
+    minAge: 3,
+    maxAge: 15
 },
 {
   id: '24',
@@ -409,7 +455,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2010 by Himalayan relief volunteers.',
   contactEmail: 'info@globalcare.org',
   contactPhone: '+91 97200 11881',
-  foundedYear: 2010
+  foundedYear: 2010,
+    minAge: 2,
+    maxAge: 15
 },
 {
   id: '25',
@@ -426,7 +474,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 1995 by a women-led NGO.',
   contactEmail: 'contact@sweethome.org',
   contactPhone: '+91 94311 55221',
-  foundedYear: 1995
+  foundedYear: 1995,
+    minAge: 5,
+    maxAge: 16
 },
 {
   id: '26',
@@ -443,7 +493,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2008 for northeastern region kids.',
   contactEmail: 'support@hopevalley.in',
   contactPhone: '+91 97060 77112',
-  foundedYear: 2008
+  foundedYear: 2008,
+    minAge: 5,
+    maxAge: 14
 },
 {
   id: '27',
@@ -460,7 +512,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2006.',
   contactEmail: 'info@rainbowcare.org',
   contactPhone: '+91 88844 66221',
-  foundedYear: 2006
+  foundedYear: 2006,
+    minAge: 5,
+    maxAge: 14
 },
 {
   id: '28',
@@ -477,7 +531,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 1990.',
   contactEmail: 'contact@sanjeevanighar.org',
   contactPhone: '+91 97855 11221',
-  foundedYear: 1990
+  foundedYear: 1990,
+    minAge: 5,
+    maxAge: 17
 },
 {
   id: '29',
@@ -494,7 +550,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2004 by Raipur social workers.',
   contactEmail: 'info@amarjyoti.org',
   contactPhone: '+91 77730 55211',
-  foundedYear: 2004
+  foundedYear: 2004,
+    minAge: 5,
+    maxAge: 18
 },
 {
   id: '30',
@@ -511,7 +569,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Running since 1992.',
   contactEmail: 'help@baluday.org',
   contactPhone: '+91 98050 88771',
-  foundedYear: 1992
+  foundedYear: 1992,
+    minAge: 4,
+    maxAge: 14
 },
 {
   id: '31',
@@ -528,7 +588,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2015.',
   contactEmail: 'care@greenleaf.org',
   contactPhone: '+91 90960 22112',
-  foundedYear: 2015
+  foundedYear: 2015,
+    minAge: 4,
+    maxAge: 15
 },
 {
   id: '32',
@@ -545,7 +607,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2007.',
   contactEmail: 'info@dishacare.org',
   contactPhone: '+91 98890 22119',
-  foundedYear: 2007
+  foundedYear: 2007,
+    minAge: 5,
+    maxAge: 15
 },
 {
   id: '33',
@@ -562,7 +626,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 1980.',
   contactEmail: 'contact@maatarahome.in',
   contactPhone: '+91 97970 55411',
-  foundedYear: 1980
+  foundedYear: 1980,
+    minAge: 5,
+    maxAge: 15
 },
 {
   id: '34',
@@ -579,7 +645,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2017.',
   contactEmail: 'help@helpinghands.org',
   contactPhone: '+91 94808 66221',
-  foundedYear: 2017
+  foundedYear: 2017,
+    minAge: 4,
+    maxAge: 15
 },
 {
   id: '35',
@@ -596,7 +664,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 1998.',
   contactEmail: 'info@shubhamcare.org',
   contactPhone: '+91 99620 22119',
-  foundedYear: 1998
+  foundedYear: 1998,
+    minAge: 4,
+    maxAge: 18
 },
 {
   id: '36',
@@ -613,7 +683,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2012.',
   contactEmail: 'grace@carehome.in',
   contactPhone: '+91 94430 55221',
-  foundedYear: 2012
+  foundedYear: 2012,
+    minAge: 3,
+    maxAge: 16
 },
 {
   id: '37',
@@ -630,7 +702,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2013.',
   contactEmail: 'support@kidstrust.org',
   contactPhone: '+91 96333 22111',
-  foundedYear: 2013
+  foundedYear: 2013,
+    minAge: 4,
+    maxAge: 18
 },
 {
   id: '38',
@@ -647,7 +721,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2000.',
   contactEmail: 'care@balsnehalaya.org',
   contactPhone: '+91 98600 77112',
-  foundedYear: 2000
+  foundedYear: 2000,
+    minAge: 4,
+    maxAge: 15
 },
 {
   id: '39',
@@ -664,7 +740,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2005.',
   contactEmail: 'info@jeevandeep.org',
   contactPhone: '+91 98720 55191',
-  foundedYear: 2005
+  foundedYear: 2005,
+    minAge: 6,
+    maxAge: 16
 },
 {
   id: '40',
@@ -681,7 +759,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2019.',
   contactEmail: 'help@angelwings.org',
   contactPhone: '+91 91234 88121',
-  foundedYear: 2019
+  foundedYear: 2019,
+    minAge: 4,
+    maxAge: 17
 },
 {
   id: '41',
@@ -698,7 +778,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Running since 1996.',
   contactEmail: 'info@saikripa.org',
   contactPhone: '+91 99819 22119',
-  foundedYear: 1996
+  foundedYear: 1996,
+    minAge: 2,
+    maxAge: 16
 },
 {
   id: '42',
@@ -715,7 +797,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2010.',
   contactEmail: 'contact@ujjwalashram.org',
   contactPhone: '+91 97725 55221',
-  foundedYear: 2010
+  foundedYear: 2010,
+    minAge: 6,
+    maxAge: 18
 },
 {
   id: '43',
@@ -732,7 +816,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2003.',
   contactEmail: 'info@newhopeharidwar.org',
   contactPhone: '+91 99273 45212',
-  foundedYear: 2003
+  foundedYear: 2003,
+    minAge: 6,
+    maxAge: 15
 },
 {
   id: '44',
@@ -749,7 +835,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 1985.',
   contactEmail: 'help@balbharti.org',
   contactPhone: '+91 94141 88220',
-  foundedYear: 1985
+  foundedYear: 1985,
+    minAge: 1,
+    maxAge: 14
 },
 {
   id: '45',
@@ -766,7 +854,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2016.',
   contactEmail: 'contact@littlebloom.org',
   contactPhone: '+91 99452 66221',
-  foundedYear: 2016
+  foundedYear: 2016,
+    minAge: 2,
+    maxAge: 18
 },
 {
   id: '46',
@@ -783,7 +873,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2004.',
   contactEmail: 'faithhome@care.in',
   contactPhone: '+91 98470 55221',
-  foundedYear: 2004
+  foundedYear: 2004,
+    minAge: 2,
+    maxAge: 18
 },
 {
   id: '47',
@@ -800,7 +892,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2018.',
   contactEmail: 'contact@unitycare.org',
   contactPhone: '+91 91230 22112',
-  foundedYear: 2018
+  foundedYear: 2018,
+    minAge: 4,
+    maxAge: 16
 },
 {
   id: '48',
@@ -817,7 +911,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2014.',
   contactEmail: 'support@brightstar.org',
   contactPhone: '+91 98370 55221',
-  foundedYear: 2014
+  foundedYear: 2014,
+    minAge: 5,
+    maxAge: 14
 },
 {
   id: '49',
@@ -834,7 +930,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2001.',
   contactEmail: 'info@sunbeamgwalior.org',
   contactPhone: '+91 90980 22112',
-  foundedYear: 2001
+  foundedYear: 2001,
+    minAge: 3,
+    maxAge: 18
 },
 {
   id: '50',
@@ -851,7 +949,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2012.',
   contactEmail: 'help@umeedfoundation.org',
   contactPhone: '+91 98730 55221',
-  foundedYear: 2012
+  foundedYear: 2012,
+    minAge: 4,
+    maxAge: 17
 },
 {
   id: '51',
@@ -868,7 +968,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2010.',
   contactEmail: 'happyhome@care.in',
   contactPhone: '+91 99440 55221',
-  foundedYear: 2010
+  foundedYear: 2010,
+    minAge: 1,
+    maxAge: 17
 },
 {
   id: '52',
@@ -885,7 +987,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 1999.',
   contactEmail: 'info@krishnabal.org',
   contactPhone: '+91 98970 55112',
-  foundedYear: 1999
+  foundedYear: 1999,
+    minAge: 3,
+    maxAge: 17
 },
 {
   id: '53',
@@ -902,7 +1006,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2008.',
   contactEmail: 'contact@charityhome.org',
   contactPhone: '+91 98030 55111',
-  foundedYear: 2008
+  foundedYear: 2008,
+    minAge: 3,
+    maxAge: 15
 },
 {
   id: '54',
@@ -919,7 +1025,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2001.',
   contactEmail: 'info@littlesteps.org',
   contactPhone: '+91 95410 22112',
-  foundedYear: 2001
+  foundedYear: 2001,
+    minAge: 6,
+    maxAge: 17
 },
 {
   id: '55',
@@ -936,7 +1044,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2014.',
   contactEmail: 'angelcare@ngo.org',
   contactPhone: '+91 99820 66119',
-  foundedYear: 2014
+  foundedYear: 2014,
+    minAge: 2,
+    maxAge: 17
 },
 {
   id: '56',
@@ -953,7 +1063,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Established in 2010.',
   contactEmail: 'support@unitedcare.org',
   contactPhone: '+91 98150 55221',
-  foundedYear: 2010
+  foundedYear: 2010,
+    minAge: 6,
+    maxAge: 14
 },
 {
   id: '57',
@@ -970,7 +1082,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Started in 2017.',
   contactEmail: 'info@sparshhome.in',
   contactPhone: '+91 97740 55112',
-  foundedYear: 2017
+  foundedYear: 2017,
+    minAge: 4,
+    maxAge: 17
 },
 {
   id: '58',
@@ -987,7 +1101,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2006.',
   contactEmail: 'contact@aaradhyaghar.org',
   contactPhone: '+91 98733 44112',
-  foundedYear: 2006
+  foundedYear: 2006,
+    minAge: 2,
+    maxAge: 16
 },
 {
   id: '59',
@@ -1004,7 +1120,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Running since 1993.',
   contactEmail: 'maashakti@care.in',
   contactPhone: '+91 91288 55111',
-  foundedYear: 1993
+  foundedYear: 1993,
+    minAge: 5,
+    maxAge: 17
 },
 {
   id: '60',
@@ -1021,7 +1139,9 @@ export const FALLBACK_ORPHANAGES: Orphanage[] = [
   history: 'Founded in 2020.',
   contactEmail: 'info@balmitra.org',
   contactPhone: '+91 98181 55172',
-  foundedYear: 2020
+  foundedYear: 2020,
+    minAge: 5,
+    maxAge: 17
 }
 ];
 

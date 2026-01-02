@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { Heart, Shirt, Apple, BookOpen, Check, Package, Home } from 'lucide-react';
+import { Shirt, Apple, BookOpen, Check, Package, Home } from 'lucide-react';
 import { useAppContext } from '../App';
 import { DonationType } from '../types';
 
@@ -25,9 +25,25 @@ const DonationPage: React.FC = () => {
     { type: DonationType.OTHER, icon: <Package />, label: "Other Supplies" },
   ];
 
+  /* 
+     Ideally, you should use environment variables for keys:
+     const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+  */
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedType) return;
+
+    // Send Email Notification
+    const serviceId = 'service_khushi_mail2003';
+    const templateId = 'template_sbe790x';
+    const publicKey = '88ImdHRezhdXkliB9';
+
+    // Mapping to the generic template fields (which likely expects user_firstname, message, etc.)
+    const templateParams = {
+      user_firstname: donorName || 'Anonymous', // Mapping donor name to firstname field
+      user_email: 'noreply@hopeconnect.org', // Fallback as we don't capture donor email in this specific form
+      message: `New Donation Request for ${orphanage.name}!\n\nType: ${selectedType}\nDetails: ${details}\n\nPlease contact the donor to coordinate.`
+    };
 
     addDonation({
       id: Math.random().toString(36).substr(2, 9),
@@ -40,25 +56,32 @@ const DonationPage: React.FC = () => {
     });
 
     setStep(3); // Success
+
+    // Actually sending
+    import('@emailjs/browser').then(emailjs => {
+      emailjs.default.send(serviceId, templateId, templateParams, publicKey)
+        .then(res => console.log('Email sent:', res.status, res.text))
+        .catch(err => console.error('Email failed:', err));
+    });
   };
 
   return (
     <div className="min-h-screen bg-slate-50 py-12">
       <div className="max-w-2xl mx-auto px-4">
-        
+
         {/* Progress Bar */}
         <div className="mb-8">
-            <div className="flex justify-between mb-2">
-                <span className={`text-xs font-semibold uppercase ${step >= 1 ? 'text-teal-600' : 'text-slate-400'}`}>Material Type</span>
-                <span className={`text-xs font-semibold uppercase ${step >= 2 ? 'text-teal-600' : 'text-slate-400'}`}>Request Details</span>
-                <span className={`text-xs font-semibold uppercase ${step >= 3 ? 'text-teal-600' : 'text-slate-400'}`}>Success</span>
-            </div>
-            <div className="h-2 bg-slate-200 rounded-full overflow-hidden">
-                <div 
-                    className="h-full bg-teal-500 transition-all duration-500 ease-out" 
-                    style={{ width: `${(step / 3) * 100}%` }}
-                ></div>
-            </div>
+          <div className="flex justify-between mb-2">
+            <span className={`text-xs font-semibold uppercase ${step >= 1 ? 'text-teal-600' : 'text-slate-400'}`}>Material Type</span>
+            <span className={`text-xs font-semibold uppercase ${step >= 2 ? 'text-teal-600' : 'text-slate-400'}`}>Request Details</span>
+            <span className={`text-xs font-semibold uppercase ${step >= 3 ? 'text-teal-600' : 'text-slate-400'}`}>Success</span>
+          </div>
+          <div className="h-2 bg-slate-200 rounded-full overflow-hidden">
+            <div
+              className="h-full bg-teal-500 transition-all duration-500 ease-out"
+              style={{ width: `${(step / 3) * 100}%` }}
+            ></div>
+          </div>
         </div>
 
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden">
@@ -98,9 +121,9 @@ const DonationPage: React.FC = () => {
                 </div>
 
                 <h2 className="text-xl font-semibold text-slate-800">
-                    Item Details
+                  Item Details
                 </h2>
-                
+
                 <div>
                   <label className="block text-sm font-medium text-slate-700 mb-2">
                     Description & Quantity
@@ -116,30 +139,30 @@ const DonationPage: React.FC = () => {
                 </div>
 
                 <div>
-                   <label className="block text-sm font-medium text-slate-700 mb-2">Your Name (Optional)</label>
-                   <input
+                  <label className="block text-sm font-medium text-slate-700 mb-2">Your Name (Optional)</label>
+                  <input
                     type="text"
                     className="w-full p-4 border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:outline-none"
                     placeholder="Leave empty to donate anonymously"
                     value={donorName}
                     onChange={(e) => setDonorName(e.target.value)}
-                   />
+                  />
                 </div>
 
                 <div className="flex gap-4">
-                    <button 
-                        type="button" 
-                        onClick={() => setStep(1)}
-                        className="w-1/3 py-4 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition"
-                    >
-                        Back
-                    </button>
-                    <button 
-                        type="submit"
-                        className="w-2/3 py-4 bg-teal-600 text-white font-bold rounded-xl hover:bg-teal-700 transition shadow-md"
-                    >
-                        Submit Request
-                    </button>
+                  <button
+                    type="button"
+                    onClick={() => setStep(1)}
+                    className="w-1/3 py-4 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition"
+                  >
+                    Back
+                  </button>
+                  <button
+                    type="submit"
+                    className="w-2/3 py-4 bg-teal-600 text-white font-bold rounded-xl hover:bg-teal-700 transition shadow-md"
+                  >
+                    Submit Request
+                  </button>
                 </div>
               </form>
             )}
@@ -147,27 +170,27 @@ const DonationPage: React.FC = () => {
             {step === 3 && (
               <div className="text-center py-8">
                 <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                    <Check className="text-green-600 w-10 h-10" />
+                  <Check className="text-green-600 w-10 h-10" />
                 </div>
                 <h2 className="text-3xl font-bold text-slate-900 mb-4">Request Submitted!</h2>
                 <p className="text-slate-600 mb-8 max-w-md mx-auto">
-                    Thank you for your kindness. We have received your request to donate <strong>{selectedType}</strong>. 
-                    <br/><br/>
-                    Our team will contact you shortly to verify the items and arrange a pickup/delivery time.
+                  Thank you for your kindness. We have received your request to donate <strong>{selectedType}</strong>.
+                  <br /><br />
+                  Our team will contact you shortly to verify the items and arrange a pickup/delivery time.
                 </p>
                 <div className="flex flex-col gap-3">
-                    <button 
-                        onClick={() => navigate('/impact')}
-                        className="w-full py-4 bg-slate-900 text-white font-bold rounded-xl hover:bg-slate-800 transition"
-                    >
-                        See Impact Dashboard
-                    </button>
-                    <button 
-                        onClick={() => navigate('/')}
-                        className="text-teal-600 font-semibold hover:underline"
-                    >
-                        Return Home
-                    </button>
+                  <button
+                    onClick={() => navigate('/impact')}
+                    className="w-full py-4 bg-slate-900 text-white font-bold rounded-xl hover:bg-slate-800 transition"
+                  >
+                    See Impact Dashboard
+                  </button>
+                  <button
+                    onClick={() => navigate('/')}
+                    className="text-teal-600 font-semibold hover:underline"
+                  >
+                    Return Home
+                  </button>
                 </div>
               </div>
             )}

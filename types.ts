@@ -26,6 +26,8 @@ export interface Orphanage {
   contactEmail: string;
   contactPhone: string;
   foundedYear: number;
+  minAge: number;
+  maxAge: number;
 }
 
 export interface DonationRecord {
